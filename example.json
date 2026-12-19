@@ -1,0 +1,11 @@
+{
+  "node": "SYNTH_HUB",
+  "delivery": "2027-01-01T19:00:00Z",
+  "as_of": "2027-01-01T18:00:00Z",
+  "max_age_minutes": 30,
+  "evidence": [
+    {"id":"old","node":"SYNTH_HUB","delivery":"2027-01-01T19:00:00Z","published_at":"2027-01-01T17:00:00Z","received_at":"2027-01-01T17:01:00Z","price_usd_per_mwh":"30.00"},
+    {"id":"eligible","node":"SYNTH_HUB","delivery":"2027-01-01T19:00:00Z","published_at":"2027-01-01T17:45:00Z","received_at":"2027-01-01T17:46:00Z","price_usd_per_mwh":"42.50"},
+    {"id":"late","node":"SYNTH_HUB","delivery":"2027-01-01T19:00:00Z","published_at":"2027-01-01T17:59:00Z","received_at":"2027-01-01T18:01:00Z","price_usd_per_mwh":"90.00"}
+  ]
+}
