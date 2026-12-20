@@ -28,7 +28,10 @@ def evaluate(case):
         if received < published:
             raise ValueError("received_at cannot precede published_at")
         row_delivery = utc(row["delivery"])
-        value = Decimal(row["price_usd_per_mwh"])
+        raw_price = row["price_usd_per_mwh"]
+        if isinstance(raw_price, bool):
+            raise ValueError("price cannot be a boolean")
+        value = Decimal(raw_price)
         if not value.is_finite():
             raise ValueError("price must be finite")
         if row["node"] != expected_node or row_delivery != delivery:
