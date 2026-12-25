@@ -40,3 +40,7 @@ Run those boundary cases end to end with `python3 -m unittest -v test_cli`.
 ## Limits
 
 This is a deterministic tool contract with synthetic evidence, not a live market feed, model evaluation, or trading system. It trusts the supplied UTC publication and receipt timestamps, selects for one node and delivery at a time, and does not verify upstream records or choose between multiple authoritative sources. A single freshness limit is a policy choice, not proof that a value is accurate.
+
+## License
+
+The original project code is licensed under the [MIT License](LICENSE). The included fixtures are synthetic; third-party market data is not licensed by this project.
